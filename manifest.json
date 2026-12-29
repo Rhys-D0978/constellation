@@ -1,0 +1,9 @@
+{
+  "id": "constellation",
+  "name": "Constellation",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "A living star map of your vault. Every note is a point of light that grows as you write.",
+  "author": "Rhys",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,19 @@
+{
+  "name": "constellation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A living star map of an Obsidian vault.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.1.2"
+  }
+}

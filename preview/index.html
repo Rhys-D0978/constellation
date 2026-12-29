@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constellation preview</title>
+<style>
+/*STYLES*/
+/* Preview only: none of this is in the plugin. */
+html, body { margin: 0; height: 100%; background: #080808; }
+#map { position: fixed; inset: 0; width: auto; height: auto; }
+#hint, #opened {
+	position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%);
+	color: #6f6f6f; font: 300 12px "Segoe UI", system-ui, sans-serif; letter-spacing: .03em;
+	pointer-events: none; opacity: 0; transition: opacity .8s; white-space: nowrap;
+}
+#opened { color: #b5b5b5; bottom: 50px; transition-duration: .25s; }
+#hint.on, #opened.on { opacity: 1; }
+#panel {
+	position: fixed; top: 18px; right: 18px; width: 250px; padding: 16px 18px; box-sizing: border-box;
+	max-height: calc(100vh - 36px); overflow: auto;
+	background: #101010; border: 1px solid #242424; border-radius: 10px;
+	color: #a8a8a8; font: 12px "Segoe UI", system-ui, sans-serif;
+}
+#panel[hidden] { display: none; }
+#panel label { display: flex; justify-content: space-between; margin-top: 11px; }
+#panel input { width: 100%; margin: 5px 0 0; accent-color: #d0d0d0; }
+#panel .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 14px; }
+#panel button {
+	padding: 7px 6px; color: #d0d0d0; background: #1a1a1a; border: 1px solid #2b2b2b; border-radius: 6px;
+	font: inherit; cursor: pointer;
+}
+#panel button:hover { background: #232323; }
+#stats { margin-top: 13px; color: #6f6f6f; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="opened"></div>
+<div id="hint">Press T to adjust the settings</div>
+<div id="panel" hidden></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
